@@ -1,0 +1,177 @@
+[gd_scene load_steps=13 format=3 uid="uid://b43nhsng5dknc"]
+
+[ext_resource type="Script" uid="uid://cc8jxy2uunbqh" path="res://Scenes/marketplace_container.gd" id="1_01cnc"]
+[ext_resource type="Texture2D" uid="uid://cyseu0rfn588t" path="res://Assets/Icons/marketplace_icon.png" id="1_ujg4o"]
+[ext_resource type="FontFile" uid="uid://caw5hde3doeyx" path="res://Assets/Fonts/argentum-sans.semibold.ttf" id="2_nyhif"]
+[ext_resource type="Script" uid="uid://bcnyg4qos0dr7" path="res://addons/SmoothScroll/SmoothScrollContainer.gd" id="4_kyhq5"]
+[ext_resource type="Script" uid="uid://mr2fibppbyip" path="res://addons/SmoothScroll/scroll_damper/expo_scroll_damper.gd" id="5_3xvvl"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c3hoy"]
+content_margin_left = 150.0
+content_margin_right = 0.0
+content_margin_bottom = 20.0
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oy5dd"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ogk8k"]
+content_margin_left = 150.0
+content_margin_right = 0.0
+content_margin_bottom = 20.0
+bg_color = Color(1, 1, 1, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3xvvl"]
+content_margin_left = 150.0
+content_margin_right = 0.0
+content_margin_bottom = 20.0
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qnhhv"]
+content_margin_left = 150.0
+content_margin_right = 0.0
+content_margin_bottom = 20.0
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="Resource" id="Resource_ujg4o"]
+script = ExtResource("5_3xvvl")
+friction = 4.0
+minimum_velocity = 0.4
+rebound_strength = 7.0
+
+[sub_resource type="Resource" id="Resource_nyhif"]
+script = ExtResource("5_3xvvl")
+friction = 4.0
+minimum_velocity = 0.4
+rebound_strength = 7.0
+
+[node name="MarketPlaceContainer" type="VBoxContainer"]
+custom_minimum_size = Vector2(650, 0)
+anchors_preset = -1
+anchor_right = 0.902778
+anchor_bottom = 1.02813
+offset_bottom = -1.0
+size_flags_vertical = 3
+script = ExtResource("1_01cnc")
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+custom_minimum_size = Vector2(0, 25)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(0, 55)
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer"]
+modulate = Color(0.878431, 0.878431, 0.878431, 1)
+custom_minimum_size = Vector2(55, 55)
+layout_mode = 2
+texture = ExtResource("1_ujg4o")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.878431, 0.878431, 0.878431, 1)
+theme_override_fonts/font = ExtResource("2_nyhif")
+theme_override_font_sizes/font_size = 35
+text = "MarketPlace"
+vertical_alignment = 1
+
+[node name="VBoxContainer7" type="VBoxContainer" parent="."]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="VBoxContainer6" type="VBoxContainer" parent="."]
+custom_minimum_size = Vector2(0, 25)
+layout_mode = 2
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="."]
+custom_minimum_size = Vector2(0, 25)
+layout_mode = 2
+
+[node name="VBoxContainer5" type="VBoxContainer" parent="."]
+custom_minimum_size = Vector2(0, 25)
+layout_mode = 2
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="."]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 15
+
+[node name="TabContainer" type="TabContainer" parent="VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_unselected_color = Color(0.878431, 0.878431, 0.878431, 0.388235)
+theme_override_colors/font_selected_color = Color(0.658824, 1, 0.0156863, 1)
+theme_override_fonts/font = ExtResource("2_nyhif")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/tab_focus = SubResource("StyleBoxFlat_c3hoy")
+theme_override_styles/panel = SubResource("StyleBoxFlat_oy5dd")
+theme_override_styles/tab_selected = SubResource("StyleBoxFlat_ogk8k")
+theme_override_styles/tab_hovered = SubResource("StyleBoxFlat_3xvvl")
+theme_override_styles/tab_unselected = SubResource("StyleBoxFlat_qnhhv")
+current_tab = 0
+
+[node name="For sale" type="TabBar" parent="VBoxContainer2/TabContainer"]
+custom_minimum_size = Vector2(0, 1000)
+layout_mode = 2
+mouse_filter = 1
+metadata/_tab_index = 0
+
+[node name="SmoothScrollContainer" type="ScrollContainer" parent="VBoxContainer2/TabContainer/For sale"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 3
+vertical_scroll_mode = 3
+script = ExtResource("4_kyhq5")
+wheel_scroll_damper = SubResource("Resource_ujg4o")
+dragging_scroll_damper = SubResource("Resource_nyhif")
+metadata/_custom_type_script = "uid://bcnyg4qos0dr7"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer2/TabContainer/For sale/SmoothScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ForSaleContainer" type="VBoxContainer" parent="VBoxContainer2/TabContainer/For sale/SmoothScrollContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+alignment = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer2/TabContainer/For sale/SmoothScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(50, 300)
+layout_mode = 2
+
+[node name="Profile" type="TabBar" parent="VBoxContainer2/TabContainer"]
+visible = false
+layout_mode = 2
+mouse_filter = 1
+metadata/_tab_index = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer2/TabContainer/Profile"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="."]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[connection signal="visibility_changed" from="." to="." method="_on_visibility_changed"]

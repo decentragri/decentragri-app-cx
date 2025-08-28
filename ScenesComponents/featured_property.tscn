@@ -1,0 +1,639 @@
+[gd_scene load_steps=44 format=3 uid="uid://nmlwpopq55r7"]
+
+[ext_resource type="Texture2D" uid="uid://bqjdbm2gw3hh0" path="res://Assets/Icons/farm_icon_white.png" id="1_u7txt"]
+[ext_resource type="FontFile" uid="uid://dtg8qxe14m8ef" path="res://Assets/Fonts/argentum-sans.medium.ttf" id="2_yvltl"]
+[ext_resource type="Texture2D" uid="uid://bwgmsdkg2wnr6" path="res://Assets/Icons/location_pin_white.png" id="3_t65xx"]
+[ext_resource type="FontFile" uid="uid://d1hefddkwf7sl" path="res://Assets/Fonts/argentum-sans.vf-regular.ttf" id="4_4ff2s"]
+[ext_resource type="Shader" uid="uid://b1e8vm876wtj0" path="res://Assets/Shaders/main_menu_button_big.gdshader" id="5_4ff2s"]
+[ext_resource type="Texture2D" uid="uid://gt6vdrttwhj3" path="res://Assets/Loader/1.png" id="5_lruot"]
+[ext_resource type="Texture2D" uid="uid://wglmkc4g02dg" path="res://Assets/Background/auth_bg.png" id="6_lruot"]
+[ext_resource type="Texture2D" uid="uid://c0lnyp1ss0smc" path="res://Assets/Loader/2.png" id="6_u7qxl"]
+[ext_resource type="FontFile" uid="uid://caw5hde3doeyx" path="res://Assets/Fonts/argentum-sans.semibold.ttf" id="7_u7qxl"]
+[ext_resource type="Texture2D" uid="uid://dtglqrnntgd8g" path="res://Assets/Loader/3.png" id="7_y8v42"]
+[ext_resource type="Texture2D" uid="uid://disnogvn0f117" path="res://Assets/Loader/4.png" id="8_2xl78"]
+[ext_resource type="Texture2D" uid="uid://c47iywekf7x6o" path="res://Assets/Loader/5.png" id="9_fujbl"]
+[ext_resource type="Texture2D" uid="uid://da1r3q6fh60jd" path="res://Assets/Loader/6.png" id="10_v1pqr"]
+[ext_resource type="Texture2D" uid="uid://bevw5svcw404c" path="res://Assets/Loader/7.png" id="11_tefa2"]
+[ext_resource type="Texture2D" uid="uid://hks2c1yrk4g5" path="res://Assets/Loader/8.png" id="12_ik51y"]
+[ext_resource type="Texture2D" uid="uid://dywmfm3ua8mi1" path="res://Assets/Loader/9.png" id="13_4b4ux"]
+[ext_resource type="Texture2D" uid="uid://bw4wwgfb303ra" path="res://Assets/Loader/10.png" id="14_fsn0r"]
+[ext_resource type="Texture2D" uid="uid://yvo4ldjkmc66" path="res://Assets/Loader/11.png" id="15_max6l"]
+[ext_resource type="Texture2D" uid="uid://bfmax1e1c5ol4" path="res://Assets/Loader/12.png" id="16_4fr6c"]
+[ext_resource type="Texture2D" uid="uid://r8m7d65vpjoa" path="res://Assets/Loader/13.png" id="17_ul5j1"]
+[ext_resource type="Texture2D" uid="uid://d1dwtnv1kwxlx" path="res://Assets/Loader/14.png" id="18_qg12f"]
+[ext_resource type="Texture2D" uid="uid://sq1hli1kpybf" path="res://Assets/Loader/15.png" id="19_la8r3"]
+[ext_resource type="Texture2D" uid="uid://d1af04e4luhmx" path="res://Assets/Loader/16.png" id="20_guasx"]
+[ext_resource type="Texture2D" uid="uid://cbd3jrwa0mp37" path="res://Assets/Loader/17.png" id="21_2oloi"]
+[ext_resource type="Texture2D" uid="uid://3gi26pxvndbb" path="res://Assets/Loader/18.png" id="22_eqetx"]
+[ext_resource type="Texture2D" uid="uid://cfcbvlnhjfhws" path="res://Assets/Loader/19.png" id="23_j71fu"]
+[ext_resource type="Texture2D" uid="uid://crdcjll36okvk" path="res://Assets/Loader/20.png" id="24_iypxd"]
+[ext_resource type="Texture2D" uid="uid://df60chnyt35i" path="res://Assets/Loader/21.png" id="25_w25rg"]
+[ext_resource type="Texture2D" uid="uid://b6fxhxo60jca" path="res://Assets/Loader/22.png" id="26_8d1gx"]
+[ext_resource type="Texture2D" uid="uid://daq47jak45x8k" path="res://Assets/Loader/23.png" id="27_5fhn5"]
+[ext_resource type="Texture2D" uid="uid://b6bjlx1c0miob" path="res://Assets/Loader/24.png" id="28_mwnfl"]
+[ext_resource type="Texture2D" uid="uid://csr808dglmm55" path="res://Assets/Loader/25.png" id="29_hybbw"]
+[ext_resource type="Texture2D" uid="uid://blw10xxm77jg8" path="res://Assets/Loader/26.png" id="30_2yceo"]
+[ext_resource type="Texture2D" uid="uid://bpjquae3nqkn5" path="res://Assets/Loader/27.png" id="31_afaaj"]
+[ext_resource type="Texture2D" uid="uid://cxj61gddh17rl" path="res://Assets/Loader/28.png" id="32_dxb3x"]
+[ext_resource type="Texture2D" uid="uid://iuxxxa4h4qv4" path="res://Assets/Loader/29.png" id="33_6mb32"]
+[ext_resource type="Texture2D" uid="uid://g516mtnlmtxn" path="res://Assets/Loader/30.png" id="34_0q4od"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ahpwo"]
+bg_color = Color(0.117647, 0.117647, 0.117647, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.227451, 0.227451, 0.227451, 1)
+corner_radius_top_left = 28
+corner_radius_top_right = 28
+corner_radius_bottom_right = 28
+corner_radius_bottom_left = 28
+shadow_color = Color(0, 0, 0, 0.192157)
+shadow_size = 30
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_y8v42"]
+shader = ExtResource("5_4ff2s")
+shader_parameter/texture = ExtResource("6_lruot")
+shader_parameter/top_left_radius = 0.0
+shader_parameter/top_right_radius = 0.0
+shader_parameter/bottom_left_radius = 0.0
+shader_parameter/bottom_right_radius = 0.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2xl78"]
+bg_color = Color(0, 0, 0, 0.768627)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fujbl"]
+bg_color = Color(0.658824, 1, 0.0156863, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+shadow_color = Color(0, 0, 0, 0.137255)
+shadow_size = 20
+shadow_offset = Vector2(0, 10)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v1pqr"]
+bg_color = Color(0.658824, 1, 0.0156863, 1)
+draw_center = false
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.832949, 0.15218, 0.0302598, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+shadow_color = Color(0, 0, 0, 0.137255)
+shadow_offset = Vector2(0, 10)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ttbag"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_lruot")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_u7qxl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_y8v42")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2xl78")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_fujbl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_v1pqr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_tefa2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ik51y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_4b4ux")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_fsn0r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_max6l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_4fr6c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_ul5j1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_qg12f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_la8r3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_guasx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_2oloi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_eqetx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_j71fu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_iypxd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_w25rg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_8d1gx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_5fhn5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_mwnfl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_hybbw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_2yceo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_afaaj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_dxb3x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_6mb32")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_0q4od")
+}],
+"loop": true,
+"name": &"default",
+"speed": 30.0
+}]
+
+[node name="FeaturedProperty" type="Panel"]
+custom_minimum_size = Vector2(650, 1100)
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_ahpwo")
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+custom_minimum_size = Vector2(586, 435)
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.0171818
+anchor_right = 1.0
+anchor_bottom = 1.00191
+offset_top = 10.1
+offset_bottom = -10.1
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="BarButtonIcon" type="TextureRect" parent="VBoxContainer/HBoxContainer/HBoxContainer2"]
+modulate = Color(0.658824, 1, 0.0156863, 1)
+custom_minimum_size = Vector2(35, 30)
+layout_mode = 2
+texture = ExtResource("1_u7txt")
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer/HBoxContainer2"]
+layout_mode = 2
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.878431, 0.878431, 0.878431, 1)
+theme_override_fonts/font = ExtResource("2_yvltl")
+theme_override_font_sizes/font_size = 32
+text = "Featured Property"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/HBoxContainer"]
+visible = false
+modulate = Color(0.658824, 1, 0.0156863, 1)
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("3_t65xx")
+expand_mode = 1
+
+[node name="Region" type="Label" parent="VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.878431, 0.878431, 0.878431, 1)
+theme_override_fonts/font = ExtResource("4_4ff2s")
+theme_override_font_sizes/font_size = 15
+text = "Manila"
+
+[node name="WeatherConditionContainer" type="VBoxContainer" parent="VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/WeatherConditionContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="HBoxContainer" type="VBoxContainer" parent="VBoxContainer/WeatherConditionContainer"]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer"]
+material = SubResource("ShaderMaterial_y8v42")
+custom_minimum_size = Vector2(650, 488)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+texture = ExtResource("6_lruot")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Panel" type="Panel" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/TextureRect"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -67.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_2xl78")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/TextureRect/Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/TextureRect/Panel/HBoxContainer"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/TextureRect/Panel/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.878431, 0.878431, 0.878431, 1)
+theme_override_fonts/font = ExtResource("7_u7qxl")
+theme_override_font_sizes/font_size = 33
+text = "Strawberry Farm"
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 25)
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 15
+
+[node name="Label2" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.435192, 0.435192, 0.435192, 1)
+theme_override_fonts/font = ExtResource("4_4ff2s")
+theme_override_font_sizes/font_size = 22
+text = "Price Per Share"
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.878431, 0.878431, 0.878431, 1)
+theme_override_fonts/font = ExtResource("7_u7qxl")
+theme_override_font_sizes/font_size = 27
+text = "$724.94"
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.435192, 0.435192, 0.435192, 1)
+theme_override_fonts/font = ExtResource("4_4ff2s")
+theme_override_font_sizes/font_size = 22
+text = "Farm Value"
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.878431, 0.878431, 0.878431, 1)
+theme_override_fonts/font = ExtResource("7_u7qxl")
+theme_override_font_sizes/font_size = 27
+text = "$724.94"
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.435192, 0.435192, 0.435192, 1)
+theme_override_fonts/font = ExtResource("4_4ff2s")
+theme_override_font_sizes/font_size = 22
+text = "Shares Amount"
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.878431, 0.878431, 0.878431, 1)
+theme_override_fonts/font = ExtResource("7_u7qxl")
+theme_override_font_sizes/font_size = 27
+text = "189"
+vertical_alignment = 1
+
+[node name="Label7" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.435192, 0.435192, 0.435192, 1)
+theme_override_fonts/font = ExtResource("4_4ff2s")
+theme_override_font_sizes/font_size = 22
+text = "Location"
+vertical_alignment = 1
+
+[node name="Label8" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.878431, 0.878431, 0.878431, 1)
+theme_override_fonts/font = ExtResource("7_u7qxl")
+theme_override_font_sizes/font_size = 27
+text = "Camarines Sur"
+vertical_alignment = 1
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 15
+
+[node name="Label2" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.435192, 0.435192, 0.435192, 1)
+theme_override_fonts/font = ExtResource("4_4ff2s")
+theme_override_font_sizes/font_size = 22
+text = "Floor Price"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.878431, 0.878431, 0.878431, 1)
+theme_override_fonts/font = ExtResource("7_u7qxl")
+theme_override_font_sizes/font_size = 27
+text = "$800.94"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.435192, 0.435192, 0.435192, 1)
+theme_override_fonts/font = ExtResource("4_4ff2s")
+theme_override_font_sizes/font_size = 22
+text = "Size"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.878431, 0.878431, 0.878431, 1)
+theme_override_fonts/font = ExtResource("7_u7qxl")
+theme_override_font_sizes/font_size = 27
+text = "10,000 sqm"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.435192, 0.435192, 0.435192, 1)
+theme_override_fonts/font = ExtResource("4_4ff2s")
+theme_override_font_sizes/font_size = 22
+text = "Crop Type"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.878431, 0.878431, 0.878431, 1)
+theme_override_fonts/font = ExtResource("7_u7qxl")
+theme_override_font_sizes/font_size = 27
+text = "Strawberry"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Label7" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.435192, 0.435192, 0.435192, 1)
+theme_override_fonts/font = ExtResource("4_4ff2s")
+theme_override_font_sizes/font_size = 22
+text = "Owner"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Label8" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer2/VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.878431, 0.878431, 0.878431, 1)
+theme_override_fonts/font = ExtResource("7_u7qxl")
+theme_override_font_sizes/font_size = 27
+text = "Pielago"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 50
+
+[node name="Button" type="Panel" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer3"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_fujbl")
+
+[node name="Label" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer3/Button"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("7_u7qxl")
+theme_override_font_sizes/font_size = 32
+text = "Buy"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LoginButton" type="TextureButton" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer3/Button"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button2" type="Panel" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer3"]
+visible = false
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_v1pqr")
+
+[node name="Label" type="Label" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer3/Button2"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("7_u7qxl")
+theme_override_font_sizes/font_size = 32
+text = "Sell"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LoginButton" type="TextureButton" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer3/Button2"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/WeatherConditionContainer/HBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="LoaderContainer" type="VBoxContainer" parent="VBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="TextureProgressBar" type="AnimatedSprite2D" parent="VBoxContainer/LoaderContainer"]
+unique_name_in_owner = true
+position = Vector2(293, 176)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_ttbag")
+autoplay = "default"
+
+[node name="Label" type="Label" parent="VBoxContainer/LoaderContainer/TextureProgressBar"]
+anchors_preset = -1
+anchor_left = -0.0625
+anchor_top = 1.05
+anchor_right = 1.0625
+anchor_bottom = 1.28
+offset_left = -100.0
+offset_top = -100.0
+offset_right = -100.0
+offset_bottom = -100.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.878431, 0.878431, 0.878431, 1)
+theme_override_fonts/font = ExtResource("4_4ff2s")
+theme_override_font_sizes/font_size = 40
+text = "Please wait"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true

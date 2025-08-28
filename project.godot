@@ -1,0 +1,87 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="decentragri-app-cx"
+run/main_scene="uid://dabgdt7clla51"
+config/features=PackedStringArray("4.4", "Mobile")
+config/icon="res://icon.svg"
+
+[autoload]
+
+WalletAppkit="*res://addons/WalletAppkit/WalletAppkit.gd"
+Utils="*res://HTTP/utils.gd"
+SessionTokens="*res://addons/BeatsSessionTokens/beats_session_tokens.gd"
+Auth="*res://HTTP/Auth.gd"
+OAuth="*res://addons/OAuth/OAuth.gd"
+User="*res://HTTP/User.gd"
+Portfolio="*res://HTTP/Portfolio.gd"
+Marketplace="*res://HTTP/Marketplace.gd"
+Wallet="*res://HTTP/Wallet.gd"
+
+[debug]
+
+gdscript/warnings/unassigned_variable=2
+gdscript/warnings/unassigned_variable_op_assign=2
+gdscript/warnings/unused_variable=2
+gdscript/warnings/unused_local_constant=2
+gdscript/warnings/unused_private_class_variable=2
+gdscript/warnings/unused_parameter=2
+gdscript/warnings/unused_signal=2
+gdscript/warnings/shadowed_variable=2
+gdscript/warnings/shadowed_variable_base_class=2
+gdscript/warnings/shadowed_global_identifier=2
+gdscript/warnings/unreachable_code=2
+gdscript/warnings/unreachable_pattern=2
+gdscript/warnings/standalone_expression=2
+gdscript/warnings/standalone_ternary=2
+gdscript/warnings/incompatible_ternary=2
+gdscript/warnings/untyped_declaration=2
+gdscript/warnings/inferred_declaration=2
+gdscript/warnings/unsafe_cast=1
+gdscript/warnings/unsafe_call_argument=2
+gdscript/warnings/unsafe_void_return=2
+gdscript/warnings/return_value_discarded=1
+gdscript/warnings/static_called_on_instance=2
+gdscript/warnings/missing_tool=2
+gdscript/warnings/integer_division=2
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/size/initial_position_type=0
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[dotnet]
+
+project/assembly_name="decentragri-app-cx"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/BeatsSessionTokens/plugin.cfg", "res://addons/SmoothScroll/plugin.cfg", "res://addons/WalletAppkit/plugin.cfg", "res://addons/easy_charts/plugin.cfg")
+
+[global_group]
+
+MainContainers=""
+ModalContainer=""
+MainMenu=""
+
+[plugins]
+
+enabled=PackedStringArray("android_appkit")
+
+[rendering]
+
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true

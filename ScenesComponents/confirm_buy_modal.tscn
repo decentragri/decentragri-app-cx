@@ -1,0 +1,245 @@
+[gd_scene load_steps=13 format=3 uid="uid://bppui1xl45os6"]
+
+[ext_resource type="Script" uid="uid://cvgkwwxutx3fh" path="res://ScenesComponents/confirm_buy_modal.gd" id="1_njvj2"]
+[ext_resource type="Texture2D" uid="uid://bfjvyxhg11ubc" path="res://Assets/Icons/finance_white_icon.png" id="1_vfyq8"]
+[ext_resource type="FontFile" uid="uid://dtg8qxe14m8ef" path="res://Assets/Fonts/argentum-sans.medium.ttf" id="2_njpl4"]
+[ext_resource type="Texture2D" uid="uid://bwgmsdkg2wnr6" path="res://Assets/Icons/location_pin_white.png" id="3_mx0fj"]
+[ext_resource type="FontFile" uid="uid://d1hefddkwf7sl" path="res://Assets/Fonts/argentum-sans.vf-regular.ttf" id="4_wnc4i"]
+[ext_resource type="Shader" uid="uid://b1e8vm876wtj0" path="res://Assets/Shaders/main_menu_button_big.gdshader" id="5_wnc4i"]
+[ext_resource type="Texture2D" uid="uid://b1q8t2d1x4tte" path="res://Assets/Background/plain_white.png" id="6_64s77"]
+[ext_resource type="Texture2D" uid="uid://wglmkc4g02dg" path="res://Assets/Background/auth_bg.png" id="7_njvj2"]
+[ext_resource type="FontFile" uid="uid://caw5hde3doeyx" path="res://Assets/Fonts/argentum-sans.semibold.ttf" id="8_64s77"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t1dhk"]
+bg_color = Color(0.117647, 0.117647, 0.117647, 1)
+corner_radius_top_left = 28
+corner_radius_top_right = 28
+corner_radius_bottom_right = 28
+corner_radius_bottom_left = 28
+shadow_color = Color(0, 0, 0, 0.192157)
+shadow_size = 30
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_q2two"]
+shader = ExtResource("5_wnc4i")
+shader_parameter/texture = ExtResource("6_64s77")
+shader_parameter/top_left_radius = 45.0
+shader_parameter/top_right_radius = 45.0
+shader_parameter/bottom_left_radius = 45.0
+shader_parameter/bottom_right_radius = 45.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_64s77"]
+bg_color = Color(0.658824, 1, 0.0156863, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+shadow_color = Color(0, 0, 0, 0.137255)
+shadow_size = 20
+shadow_offset = Vector2(0, 10)
+
+[node name="ConfirmBuyModal" type="VBoxContainer"]
+custom_minimum_size = Vector2(645, 1191)
+anchors_preset = -1
+anchor_left = 0.0520833
+anchor_top = 0.0347656
+anchor_right = 0.947917
+anchor_bottom = 0.965234
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_njvj2")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel" type="Panel" parent="."]
+custom_minimum_size = Vector2(0, 600)
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_styles/panel = SubResource("StyleBoxFlat_t1dhk")
+
+[node name="Container" type="HBoxContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel/Container"]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/Container"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel/Container/VBoxContainer"]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/Container/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel/Container/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+alignment = 1
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Panel/Container/VBoxContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(577, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="BarButtonIcon" type="TextureRect" parent="Panel/Container/VBoxContainer/VBoxContainer/HBoxContainer/HBoxContainer2"]
+modulate = Color(0.658824, 1, 0.0156863, 1)
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("1_vfyq8")
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="Panel/Container/VBoxContainer/VBoxContainer/HBoxContainer/HBoxContainer2"]
+layout_mode = 2
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.878431, 0.878431, 0.878431, 1)
+theme_override_fonts/font = ExtResource("2_njpl4")
+theme_override_font_sizes/font_size = 40
+text = "Confirm your purchase"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Panel/Container/VBoxContainer/VBoxContainer/HBoxContainer"]
+visible = false
+modulate = Color(0.658824, 1, 0.0156863, 1)
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("3_mx0fj")
+expand_mode = 1
+
+[node name="Region" type="Label" parent="Panel/Container/VBoxContainer/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.878431, 0.878431, 0.878431, 1)
+theme_override_fonts/font = ExtResource("4_wnc4i")
+theme_override_font_sizes/font_size = 15
+text = "Manila"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Panel/Container/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Panel/Container/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label2" type="Label" parent="Panel/Container/VBoxContainer/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.627451, 0.627451, 0.627451, 1)
+theme_override_fonts/font = ExtResource("2_njpl4")
+theme_override_font_sizes/font_size = 26
+text = "Your Balance:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Balance" type="Label" parent="Panel/Container/VBoxContainer/VBoxContainer/HBoxContainer3"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.627451, 0.627451, 0.627451, 1)
+theme_override_fonts/font = ExtResource("2_njpl4")
+theme_override_font_sizes/font_size = 26
+text = "5000 DAGRI"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="Panel/Container/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 180)
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="SaleImage" type="TextureRect" parent="Panel/Container/VBoxContainer/VBoxContainer/HBoxContainer4"]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_q2two")
+custom_minimum_size = Vector2(200, 180)
+layout_mode = 2
+size_flags_vertical = 0
+texture = ExtResource("7_njvj2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/Container/VBoxContainer/VBoxContainer/HBoxContainer4"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel/Container/VBoxContainer/VBoxContainer/HBoxContainer4/VBoxContainer"]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+
+[node name="Name" type="Label" parent="Panel/Container/VBoxContainer/VBoxContainer/HBoxContainer4/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.627451, 0.627451, 0.627451, 1)
+theme_override_fonts/font = ExtResource("2_njpl4")
+theme_override_font_sizes/font_size = 36
+text = "Strawberry farm"
+vertical_alignment = 1
+
+[node name="PricePerToken" type="Label" parent="Panel/Container/VBoxContainer/VBoxContainer/HBoxContainer4/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+mouse_filter = 1
+theme_override_colors/font_color = Color(0.878431, 0.878431, 0.878431, 1)
+theme_override_fonts/font = ExtResource("8_64s77")
+theme_override_font_sizes/font_size = 30
+text = "100 DAGRI"
+vertical_alignment = 1
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="Panel/Container/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 110)
+layout_mode = 2
+
+[node name="Button" type="Panel" parent="Panel/Container/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_64s77")
+
+[node name="Label" type="Label" parent="Panel/Container/VBoxContainer/VBoxContainer/Button"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("8_64s77")
+theme_override_font_sizes/font_size = 32
+text = "Buy"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BuyButton" type="TextureButton" parent="Panel/Container/VBoxContainer/VBoxContainer/Button"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Panel/Container"]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2

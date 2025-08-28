@@ -1,0 +1,277 @@
+[gd_scene load_steps=22 format=3 uid="uid://bj2bfr6u8htxw"]
+
+[ext_resource type="Script" uid="uid://jb6l83riirv5" path="res://Scenes/main_menu.gd" id="1_vr1f0"]
+[ext_resource type="Texture2D" uid="uid://csiwy1ttdglyp" path="res://Assets/Logo/decentra_logo2.png" id="2_t1dhk"]
+[ext_resource type="FontFile" uid="uid://b5ofmvuwbvdxo" path="res://Assets/Fonts/argentum-sans.black.ttf" id="3_5egv6"]
+[ext_resource type="Texture2D" uid="uid://5i40iea3mepf" path="res://Assets/Icons/notification_icon_white.png" id="4_vtepg"]
+[ext_resource type="Script" uid="uid://bcnyg4qos0dr7" path="res://addons/SmoothScroll/SmoothScrollContainer.gd" id="5_8dnnj"]
+[ext_resource type="Script" uid="uid://mr2fibppbyip" path="res://addons/SmoothScroll/scroll_damper/expo_scroll_damper.gd" id="6_m3bi6"]
+[ext_resource type="PackedScene" uid="uid://c5kh2grbqt4wg" path="res://Scenes/wallet_container.tscn" id="7_wyh8j"]
+[ext_resource type="PackedScene" uid="uid://b43nhsng5dknc" path="res://Scenes/marketplace_container.tscn" id="8_ujyyl"]
+[ext_resource type="PackedScene" uid="uid://cvpssgrldyge0" path="res://Scenes/home_container.tscn" id="9_mkpwh"]
+[ext_resource type="PackedScene" uid="uid://2ag2v51sodnk" path="res://Scenes/botom_menu_buttons_container.tscn" id="10_4nkqq"]
+[ext_resource type="FontFile" uid="uid://d1hefddkwf7sl" path="res://Assets/Fonts/argentum-sans.vf-regular.ttf" id="11_ehtkc"]
+[ext_resource type="PackedScene" uid="uid://bppui1xl45os6" path="res://ScenesComponents/confirm_buy_modal.tscn" id="12_t1dhk"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rf5tc"]
+bg_color = Color(0.117647, 0.117647, 0.117647, 0.901961)
+border_width_bottom = 1
+border_color = Color(0.227451, 0.227451, 0.227451, 1)
+shadow_color = Color(0, 0, 0, 0.435294)
+shadow_size = 20
+
+[sub_resource type="Resource" id="Resource_5j4ok"]
+script = ExtResource("6_m3bi6")
+friction = 4.0
+minimum_velocity = 0.4
+rebound_strength = 7.0
+
+[sub_resource type="Resource" id="Resource_8ac43"]
+script = ExtResource("6_m3bi6")
+friction = 4.0
+minimum_velocity = 0.4
+rebound_strength = 7.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qiamd"]
+bg_color = Color(0.0705882, 0.0705882, 0.0705882, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_size = 15
+
+[sub_resource type="Animation" id="Animation_5n0dv"]
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MessageBox:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(30, -209)]
+}
+
+[sub_resource type="Animation" id="Animation_84iac"]
+resource_name = "error_animation"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MessageBox:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 1.8, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(104, -92), Vector2(104, 13), Vector2(104, 13), Vector2(104, -92)]
+}
+
+[sub_resource type="Animation" id="Animation_2jah6"]
+resource_name = "error_message"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MessageBox:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 4.76667, 4.96667),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(30, -341), Vector2(30, 32), Vector2(30, 32), Vector2(30, -209)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ne6ao"]
+_data = {
+&"RESET": SubResource("Animation_5n0dv"),
+&"error_animation": SubResource("Animation_84iac"),
+&"error_message": SubResource("Animation_2jah6")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vr1f0"]
+bg_color = Color(0, 0, 0, 0.85098)
+
+[node name="MainMenu" type="Control" groups=["MainMenu"]]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_force_pass_scroll_events = false
+script = ExtResource("1_vr1f0")
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.0705882, 0.0705882, 0.0705882, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ColorRect/VBoxContainer"]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="ColorRect/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_rf5tc")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect/VBoxContainer/HBoxContainer/Panel"]
+custom_minimum_size = Vector2(680, 128)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0277778
+anchor_top = 0.0733333
+anchor_right = 0.972222
+anchor_bottom = 0.926667
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ColorRect/VBoxContainer/HBoxContainer/Panel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="ColorRect/VBoxContainer/HBoxContainer/Panel/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+texture = ExtResource("2_t1dhk")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="ColorRect/VBoxContainer/HBoxContainer/Panel/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.658824, 1, 0.0156863, 1)
+theme_override_fonts/font = ExtResource("3_5egv6")
+theme_override_font_sizes/font_size = 36
+text = "DECENTRAGRI"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect/VBoxContainer/HBoxContainer/Panel/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(235, 0)
+layout_mode = 2
+
+[node name="NotificationButton" type="TextureButton" parent="ColorRect/VBoxContainer/HBoxContainer/Panel/VBoxContainer/HBoxContainer"]
+modulate = Color(0.658824, 1, 0.0156863, 1)
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+texture_normal = ExtResource("4_vtepg")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="SmoothScrollContainer" type="ScrollContainer" parent="ColorRect/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+script = ExtResource("5_8dnnj")
+wheel_scroll_damper = SubResource("Resource_5j4ok")
+dragging_scroll_damper = SubResource("Resource_8ac43")
+metadata/_custom_type_script = "uid://bcnyg4qos0dr7"
+
+[node name="ContentContainer" type="VBoxContainer" parent="ColorRect/VBoxContainer/SmoothScrollContainer"]
+custom_minimum_size = Vector2(650, 800)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 3
+
+[node name="HomeContainer" parent="ColorRect/VBoxContainer/SmoothScrollContainer/ContentContainer" groups=["MainContainers"] instance=ExtResource("9_mkpwh")]
+layout_mode = 2
+
+[node name="WalletContainer" parent="ColorRect/VBoxContainer/SmoothScrollContainer/ContentContainer" groups=["MainContainers"] instance=ExtResource("7_wyh8j")]
+visible = false
+layout_mode = 2
+
+[node name="MarketPlaceContainer" parent="ColorRect/VBoxContainer/SmoothScrollContainer/ContentContainer" groups=["MainContainers"] instance=ExtResource("8_ujyyl")]
+visible = false
+layout_mode = 2
+
+[node name="BotomMenuButtonsContainer" parent="ColorRect/VBoxContainer" instance=ExtResource("10_4nkqq")]
+layout_mode = 2
+
+[node name="MessageBox" type="Panel" parent="."]
+z_index = 99
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0416667
+anchor_top = -0.163281
+anchor_right = 0.963889
+anchor_bottom = -0.024219
+offset_left = -2.47955e-05
+offset_top = -0.000335693
+offset_bottom = -0.000335693
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_qiamd")
+metadata/_edit_use_anchors_ = true
+
+[node name="ErrorLabel" type="Label" parent="MessageBox"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("11_ehtkc")
+theme_override_font_sizes/font_size = 32
+text = "An error eyyy!"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+unique_name_in_owner = true
+libraries = {
+&"": SubResource("AnimationLibrary_ne6ao")
+}
+
+[node name="ModalPanel" type="Panel" parent="." groups=["ModalContainer"]]
+unique_name_in_owner = true
+visible = false
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_vr1f0")
+
+[node name="ConfirmBuyModal" parent="ModalPanel" groups=["ModalContainer"] instance=ExtResource("12_t1dhk")]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -322.5
+offset_top = -595.5
+offset_right = 322.5
+offset_bottom = 595.5
+
+[connection signal="pressed" from="ColorRect/VBoxContainer/HBoxContainer/Panel/VBoxContainer/HBoxContainer/NotificationButton" to="." method="_on_notification_button_pressed"]
+[connection signal="gui_input" from="ModalPanel" to="." method="_on_modal_panel_gui_input"]
